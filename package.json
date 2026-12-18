@@ -1,0 +1,8 @@
+{
+  "name": "december-gift",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

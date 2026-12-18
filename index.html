@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101018">
+    <meta name="description" content="A small December surprise, made for a curious mind.">
+    <title>A little something for December</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="engine.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <section id="sealed" class="sealed" aria-labelledby="sealed-title">
+        <div class="seal-orbit" aria-hidden="true">
+          <span class="seal-core"></span>
+          <span class="seal-ring seal-ring-one"></span>
+          <span class="seal-ring seal-ring-two"></span>
+          <span class="seal-dot"></span>
+        </div>
+        <p class="eyebrow">A personal transmission · 01 / 01</p>
+        <h1 id="sealed-title">Something is on its way.</h1>
+        <p class="sealed-copy">Made for you. Open when the calendar says so.</p>
+        <div class="countdown" role="timer" aria-label="Time remaining until December 23, 2026" aria-live="off">
+          <div><strong id="days">00</strong><span>days</span></div>
+          <div><strong id="hours">00</strong><span>hours</span></div>
+          <div><strong id="minutes">00</strong><span>minutes</span></div>
+          <div><strong id="seconds">00</strong><span>seconds</span></div>
+        </div>
+        <p class="open-date">The seal opens on <span>23 December 2026</span></p>
+        <span class="small-orbit" aria-hidden="true">✳</span>
+        <footer class="footer">A little anticipation is part of the present.</footer>
+      </section>
+
+      <section id="experience" class="experience" aria-labelledby="main-title" hidden>
+        <header class="topbar">
+          <a class="wordmark" href="#" aria-label="A little elsewhere home"><span class="brand-mark">✳</span> THE ELSEWHERE ENGINE</a>
+          <div class="topbar-right">
+            <span class="birthday-note">23 December <span aria-hidden="true">·</span> made for a mind in motion</span>
+            <button id="sound-toggle" class="icon-button" type="button" aria-pressed="false" aria-label="Turn sound on" title="Turn sound on">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h4l5 4V6l-5 4H4Z"/><path d="M16 9a5 5 0 0 1 0 6M18.5 6.5a9 9 0 0 1 0 11"/></svg>
+            </button>
+          </div>
+        </header>
+
+        <div class="intro">
+          <p class="eyebrow"><span class="live-dot"></span> A birthday instrument for making what-ifs</p>
+          <h1 id="main-title">Happy birthday, <em>builder.</em></h1>
+          <p class="intro-copy">You already know how to make things work. Here, try making something that probably shouldn't.</p>
+        </div>
+
+        <div class="workbench">
+          <section class="controls panel" aria-labelledby="recipe-heading">
+            <div class="section-heading">
+              <div><p class="eyebrow">01 — Gather the impossible</p><h2 id="recipe-heading">Choose your ingredients</h2></div>
+              <button id="shuffle" class="text-button" type="button"><span aria-hidden="true">↻</span> Surprise me</button>
+            </div>
+            <label class="ingredient">
+              <span class="ingredient-index">A</span>
+              <span class="ingredient-text"><span class="field-label">Imagine</span><select id="imagine" aria-label="Choose what to imagine"></select></span>
+            </label>
+            <label class="ingredient">
+              <span class="ingredient-index">B</span>
+              <span class="ingredient-text"><span class="field-label">Then break a rule</span><select id="twist" aria-label="Choose an impossible rule"></select></span>
+            </label>
+            <label class="ingredient">
+              <span class="ingredient-index">C</span>
+              <span class="ingredient-text"><span class="field-label">Power it with</span><select id="fuel" aria-label="Choose a power source"></select></span>
+            </label>
+            <button id="build" class="primary-button" type="button"><span>Make it real</span><span aria-hidden="true">↗</span></button>
+            <p class="privacy-note"><span aria-hidden="true">⌁</span> Your ideas stay right here, on this device.</p>
+          </section>
+
+          <section class="creation panel" aria-label="Your generated creation">
+            <div class="creation-topline"><span id="creation-number">UNMADE THING · 001</span><span class="spark-label"><span>✦</span> ONE OF A KIND</span></div>
+            <div class="art-wrap">
+              <canvas id="artifact-art" width="720" height="510" role="img" aria-label="An animated one-of-a-kind artwork"></canvas>
+              <div class="art-grain" aria-hidden="true"></div>
+              <span class="art-coordinate" aria-hidden="true">23° · ∞</span>
+            </div>
+            <div class="artifact-copy">
+              <p class="eyebrow">A new possibility</p>
+              <h2 id="artifact-title">Waiting for a spark</h2>
+              <p id="artifact-description">Combine three impossible ingredients and see what takes shape.</p>
+            </div>
+            <div class="creation-actions">
+              <button id="save" class="secondary-button" type="button" disabled><span aria-hidden="true">＋</span> Keep this one</button>
+              <button id="download" class="quiet-button" type="button" disabled><span aria-hidden="true">↓</span> Save artwork</button>
+            </div>
+          </section>
+        </div>
+
+        <section class="collection-section" aria-labelledby="collection-title">
+          <div class="collection-heading">
+            <div><p class="eyebrow">02 — Keep the strange ones</p><h2 id="collection-title">Your pocket collection <span id="collection-count">0</span></h2></div>
+            <button id="export" class="text-button" type="button" disabled>Export collection <span aria-hidden="true">↗</span></button>
+          </div>
+          <p id="empty-collection" class="empty-note">The first idea is always a little brave. Make something, then keep it here.</p>
+          <div id="collection" class="collection" aria-live="polite"></div>
+        </section>
+
+        <footer class="experience-footer">
+          <span>Made of code, curiosity & a little birthday magic.</span>
+          <button id="reset" class="reset-button" type="button" title="Clear this device's saved collection">Clear this device</button>
+        </footer>
+      </section>
+    </main>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
